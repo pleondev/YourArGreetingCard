@@ -4,23 +4,33 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#e8edf5">
-<title>YourArGreetingCard · Des cartes de vœux qui prennent vie</title>
+<title>Carte de vœux en réalité augmentée, gratuite · YourArGreetingCard</title>
 <meta name="description" content="Crée une carte de Noël ou de Nouvel An, imprime-la : un monde en 3D en sort quand on la vise avec un téléphone. Gratuit, sans compte.">
-<meta property="og:title" content="YourArGreetingCard">
-<meta property="og:description" content="Une carte de vœux en papier. Un monde en 3D en sort.">
-<link rel="icon" href="./icone.svg" type="image/svg+xml">
-  <script type="module" crossorigin src="./assets/vitrine-Dgj--fT8.js"></script>
+<link rel="canonical" href="https://pleondev.github.io/YourArGreetingCard/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="YourArGreetingCard">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:url" content="https://pleondev.github.io/YourArGreetingCard/">
+<meta property="og:title" content="Carte de vœux en réalité augmentée, gratuite · YourArGreetingCard">
+<meta property="og:description" content="Crée une carte de Noël ou de Nouvel An, imprime-la : un monde en 3D en sort quand on la vise avec un téléphone. Gratuit, sans compte.">
+<meta property="og:image" content="https://pleondev.github.io/YourArGreetingCard/partage.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"YourArGreetingCard","url":"https://pleondev.github.io/YourArGreetingCard/","description":"Éditeur gratuit de cartes de vœux en réalité augmentée : on imprime la carte, un monde en 3D en sort quand on la vise avec un téléphone.","applicationCategory":"DesignApplication","operatingSystem":"Web, iOS, Android","inLanguage":["fr","en"],"isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"image":"https://pleondev.github.io/YourArGreetingCard/partage.jpg"}</script>
+<link rel="icon" href="./icone.svg" type="image/svg+xml">
+  <script type="module" crossorigin src="./assets/vitrine-B7nOWZMq.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/base-CLQ1Zqvv.js">
   <link rel="modulepreload" crossorigin href="./assets/langue-n4R6JdtH.js">
   <link rel="modulepreload" crossorigin href="./assets/mesure-CirMpgRk.js">
-  <link rel="modulepreload" crossorigin href="./assets/preload-helper-e0W50wx6.js">
+  <link rel="modulepreload" crossorigin href="./assets/preload-helper-znJJfNAw.js">
   <link rel="modulepreload" crossorigin href="./assets/theme-Dg-HVKTZ.js">
   <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-BLXQ4ufn.js">
-  <link rel="modulepreload" crossorigin href="./assets/rendu-SBtICVUi.js">
-  <link rel="modulepreload" crossorigin href="./assets/sons-BkGjRPFj.js">
-  <link rel="modulepreload" crossorigin href="./assets/stockage-6WkZMBVF.js">
-  <link rel="stylesheet" crossorigin href="./assets/preload-helper-9obkjV74.css">
-  <link rel="stylesheet" crossorigin href="./assets/vitrine-Bppj9OSe.css">
+  <link rel="modulepreload" crossorigin href="./assets/rendu-bEvq2Etj.js">
+  <link rel="modulepreload" crossorigin href="./assets/sons-BOKYrL4T.js">
+  <link rel="modulepreload" crossorigin href="./assets/stockage-DXSExERn.js">
+  <link rel="stylesheet" crossorigin href="./assets/preload-helper-DKRLvHjF.css">
+  <link rel="stylesheet" crossorigin href="./assets/vitrine-CgGcVixe.css">
   <link rel="stylesheet" crossorigin href="./assets/base-C5cEDfbG.css">
 </head>
 <body>
@@ -61,7 +71,7 @@
 </section>
 
 <section class="gratuit" id="gratuit" data-cote="0"><div class="scene"><canvas id="c-piece" role="img" aria-label="Une pièce d’or tombe dans la neige : 0 € d’un côté, 0 compte de l’autre" data-en-label="A gold coin falls in the snow: €0 on one side, 0 sign-up on the other"></canvas></div>
-  <div class="texte"><h2><span data-en="Totally free.">Totalement gratuit.</span> <span data-en="No account.">Et sans compte.</span></h2><p data-en="Create, print, send, bring to life: you pay nothing. In return, a small signature stays on the back of your card.">Créer, imprimer, envoyer, animer : tu ne paies rien. En échange, une petite signature reste au dos de ta carte.</p><button type="button" class="bouton grand" id="lancer" data-en="Flip the coin">Lancer la pièce</button></div>
+  <div class="texte"><h2><span data-en="Totally free.">Totalement gratuit.</span> <span data-en="No account.">Et sans compte.</span></h2><p data-en="Create, print, send, bring to life: you pay nothing. In return, a small credit stays on your card.">Créer, imprimer, envoyer, animer : tu ne paies rien. En échange, une petite mention du site reste sur ta carte.</p><button type="button" class="bouton grand" id="lancer" data-en="Flip the coin">Lancer la pièce</button></div>
 </section>
 
 <section class="fin" id="fin"><div class="scene"><canvas id="c-fin" role="img" aria-label="Feu d’artifice sur une ville en papier" data-en-label="Fireworks over a paper city"></canvas></div><div class="texte"><h2 data-en="Write a name in the sky.">Écris un nom dans le ciel.</h2><form id="ciel"><label class="cache" for="nom-ciel" data-en="First name">Prénom</label><input id="nom-ciel" maxlength="14" autocomplete="off" spellcheck="false" enterkeyhint="go"><button class="bouton grand clair" data-en="Light it up">Allumer</button></form><p><a class="bouton grand" id="faire" href="creer/" data-en="Make the card">Créer sa carte</a><span data-en="Or touch the sky: every tap launches a rocket.">Ou touche le ciel : chaque appui lance une fusée.</span></p></div>
