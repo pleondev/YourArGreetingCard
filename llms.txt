@@ -19,4 +19,5 @@ Free augmented reality greeting card maker (Christmas, New Year, holidays). Desi
 - [Présentation / Home](https://pleondev.github.io/YourArGreetingCard/)
 - [Créer une carte / Make a card](https://pleondev.github.io/YourArGreetingCard/creer/)
 - [Crédits et confidentialité / Credits and privacy](https://pleondev.github.io/YourArGreetingCard/credits/)
+- [Aide / Help](https://pleondev.github.io/YourArGreetingCard/aide/)
 - [Conditions d'utilisation / Terms of use](https://pleondev.github.io/YourArGreetingCard/conditions/)

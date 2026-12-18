@@ -19,18 +19,19 @@
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"YourArGreetingCard","url":"https://pleondev.github.io/YourArGreetingCard/","description":"Éditeur gratuit de cartes de vœux en réalité augmentée : on imprime la carte, un monde en 3D en sort quand on la vise avec un téléphone.","applicationCategory":"DesignApplication","operatingSystem":"Web, iOS, Android","inLanguage":["fr","en"],"isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"image":"https://pleondev.github.io/YourArGreetingCard/partage.jpg"}</script>
 <link rel="icon" href="./icone.svg" type="image/svg+xml">
-  <script type="module" crossorigin src="./assets/vitrine-Bq3bPvDN.js"></script>
-  <link rel="modulepreload" crossorigin href="./assets/base-CLQ1Zqvv.js">
+  <script type="module" crossorigin src="./assets/vitrine-Bs_f6qEi.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/ico-BlVPhJ_e.js">
+  <link rel="modulepreload" crossorigin href="./assets/base-Cp8Rbn9i.js">
   <link rel="modulepreload" crossorigin href="./assets/langue-n4R6JdtH.js">
-  <link rel="modulepreload" crossorigin href="./assets/mesure-CirMpgRk.js">
-  <link rel="modulepreload" crossorigin href="./assets/preload-helper-znJJfNAw.js">
+  <link rel="modulepreload" crossorigin href="./assets/mesure-ChmS6Mus.js">
+  <link rel="modulepreload" crossorigin href="./assets/preload-helper-CVpTRPXV.js">
   <link rel="modulepreload" crossorigin href="./assets/theme-Dg-HVKTZ.js">
   <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-BLXQ4ufn.js">
-  <link rel="modulepreload" crossorigin href="./assets/rendu-Dn9STzTr.js">
-  <link rel="modulepreload" crossorigin href="./assets/sons-C4GVSKZR.js">
-  <link rel="modulepreload" crossorigin href="./assets/stockage-2sgRSasr.js">
-  <link rel="stylesheet" crossorigin href="./assets/preload-helper-DKRLvHjF.css">
-  <link rel="stylesheet" crossorigin href="./assets/vitrine-Bvv8G7Ys.css">
+  <link rel="modulepreload" crossorigin href="./assets/rendu-B_P6PAhE.js">
+  <link rel="modulepreload" crossorigin href="./assets/sons-B5V1uXiK.js">
+  <link rel="modulepreload" crossorigin href="./assets/stockage-Dt2rDt1-.js">
+  <link rel="stylesheet" crossorigin href="./assets/preload-helper-zLMsYblY.css">
+  <link rel="stylesheet" crossorigin href="./assets/vitrine-B1QH9V5k.css">
   <link rel="stylesheet" crossorigin href="./assets/base-C5cEDfbG.css">
 </head>
 <body>
@@ -40,7 +41,7 @@
 <main>
 <section class="eveil" id="eveil" aria-label="La carte qui prend vie" data-en-label="The card that comes alive"><div class="fixe">
   <div class="scene"><img class="secours" src="./f/village-p-m.webp" alt="" width="900" height="1277"><canvas id="c-eveil" role="img" aria-label="Une carte s’ouvre et un village en sort" data-en-label="A card opens and a village rises from it"></canvas></div>
-  <div class="dit d0"><h1><span data-en="A card for">Une carte pour</span> <label><span class="cache" data-en="First name">Prénom</span><input id="prenom" maxlength="14" autocomplete="off" spellcheck="false" enterkeyhint="done"></label></h1><p id="invite"><span class="souris" data-en="Type a name, then scroll.">Écris un prénom, puis fais défiler.</span><span class="tactile"><span data-en="Type a name, then swipe up">Écris un prénom, puis glisse vers le haut</span><i class="monte" aria-hidden="true"></i></span></p></div>
+  <div class="dit d0"><h1><span data-en="A card for">Une carte pour</span> <label><span class="cache" data-en="First name">Prénom</span><input id="prenom" maxlength="14" autocomplete="off" spellcheck="false" enterkeyhint="done"></label></h1><p class="resume" data-en="Print it, fold it, point your phone at it: a 3D world rises from the paper. Free, no account, no app.">Imprime-la, plie-la, vise-la avec ton téléphone : un monde en 3D sort du papier. Gratuit, sans compte, sans application.</p><p id="invite"><span class="souris" data-en="Type a name, then scroll.">Écris un prénom, puis fais défiler.</span><span class="tactile"><span data-en="Type a name, then swipe up">Écris un prénom, puis glisse vers le haut</span><i class="monte" aria-hidden="true"></i></span></p></div>
   <div class="dit d1"><h2 data-en="It opens.">Elle s’ouvre.</h2></div>
   <div class="dit d2"><h2 data-en="A village climbs out.">Un village en sort.</h2></div>
   <div class="dit d3"><h2 data-en="Touch it.">Touche-le.</h2><p data-en="The bell, the gifts, the tree: everything answers.">La cloche, les cadeaux, le sapin : tout répond.</p><p class="astuce" id="astuce" data-en="Draw with your finger: write your name in the snow.">Dessine du doigt : écris ton prénom dans la neige.</p><div class="rang"><a class="bouton grand" data-nom href="creer/"><span data-en="Make this card">Créer cette carte</span></a><button type="button" class="rond plein" id="son"></button><button type="button" class="bouton tactile" id="neige" aria-pressed="false"><span class="hors" data-en="Write my name in the snow">Écrire mon prénom dans la neige</span><span class="dans" data-en="Done, back to scrolling">Terminé, reprendre le défilement</span></button></div></div>
@@ -75,7 +76,7 @@
 </section>
 
 <section class="fin" id="fin"><div class="scene"><canvas id="c-fin" role="img" aria-label="Feu d’artifice sur une ville en papier" data-en-label="Fireworks over a paper city"></canvas></div><div class="texte"><h2 data-en="Write a name in the sky.">Écris un nom dans le ciel.</h2><form id="ciel"><label class="cache" for="nom-ciel" data-en="First name">Prénom</label><input id="nom-ciel" maxlength="14" autocomplete="off" spellcheck="false" enterkeyhint="go"><button class="bouton grand clair" data-en="Light it up">Allumer</button></form><p><a class="bouton grand" id="faire" href="creer/" data-en="Make the card">Créer sa carte</a><span data-en="Or touch the sky: every tap launches a rocket.">Ou touche le ciel : chaque appui lance une fusée.</span></p></div>
-  <footer><span>YourArGreetingCard</span><a href="conditions/" data-en="Terms of use">Conditions d’utilisation</a><a href="credits/" data-en="Credits and privacy">Crédits et confidentialité</a></footer></section>
+  <footer><span>YourArGreetingCard</span><a href="aide/" data-en="Help">Aide</a><a href="conditions/" data-en="Terms of use">Conditions d’utilisation</a><a href="credits/" data-en="Credits and privacy">Crédits et confidentialité</a></footer></section>
 </main>
 </body>
 </html>
