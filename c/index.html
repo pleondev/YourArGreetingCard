@@ -9,16 +9,16 @@
 <title>Une carte pour toi</title>
 <meta name="description" content="Une carte de vœux qui prend vie.">
 <link rel="icon" href="../icone.svg" type="image/svg+xml">
-  <script type="module" crossorigin src="../assets/carte-CzcFmVJk.js"></script>
+  <script type="module" crossorigin src="../assets/carte-CRfqZ2CC.js"></script>
   <link rel="modulepreload" crossorigin href="../assets/base-CLQ1Zqvv.js">
   <link rel="modulepreload" crossorigin href="../assets/langue-n4R6JdtH.js">
   <link rel="modulepreload" crossorigin href="../assets/mesure-CirMpgRk.js">
   <link rel="modulepreload" crossorigin href="../assets/theme-Dg-HVKTZ.js">
   <link rel="modulepreload" crossorigin href="../assets/rolldown-runtime-BLXQ4ufn.js">
-  <link rel="modulepreload" crossorigin href="../assets/rendu-BR5saV03.js">
-  <link rel="modulepreload" crossorigin href="../assets/sons-BgqEc4aL.js">
-  <link rel="modulepreload" crossorigin href="../assets/vue-BbIjTiZs.js">
-  <link rel="stylesheet" crossorigin href="../assets/carte-Bmhd7i3a.css">
+  <link rel="modulepreload" crossorigin href="../assets/rendu-Dn9STzTr.js">
+  <link rel="modulepreload" crossorigin href="../assets/sons-m1vM6cZM.js">
+  <link rel="modulepreload" crossorigin href="../assets/vue-MX0giUT6.js">
+  <link rel="stylesheet" crossorigin href="../assets/carte-BI1UG8Gm.css">
 </head>
 <body class="attente">
 <canvas id="camera" aria-hidden="true"></canvas>
@@ -48,6 +48,16 @@
   <button type="button" class="simple clair" id="viser-sans" hidden data-en="See it without the camera">Voir sans la caméra</button>
 </section>
 <nav class="dock" id="dock" hidden></nav>
+<section class="lecture" id="lecture" aria-label="Lire la carte, étape par étape" data-en-label="Read the card, step by step" hidden>
+  <figure class="feuille" id="feuille" hidden></figure>
+  <nav class="onglets" id="onglets" aria-label="Les parties de la carte" data-en-label="The parts of the card"></nav>
+  <div class="lecture-texte"><b id="lecture-titre"></b><span id="lecture-note"></span></div>
+  <div class="lecture-nav">
+    <button type="button" class="simple" id="lecture-prec"></button>
+    <span class="compte" id="lecture-compte" aria-live="polite"></span>
+    <button type="button" class="plein" id="lecture-suiv"></button>
+  </div>
+</section>
 <div class="bande" id="bande" role="status" hidden><p></p><button type="button" hidden></button><button type="button" class="fermer" data-ico="X" aria-label="Fermer" data-en-label="Close"></button><i class="temps"></i></div>
 <aside class="invite" id="invite" aria-labelledby="invite-t" hidden>
   <img src="../icone.svg" alt="" width="44" height="44">
