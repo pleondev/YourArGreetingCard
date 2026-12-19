@@ -1,73 +1,10 @@
-<!doctype html>
-<html lang="fr">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#0b1411">
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>La carte a déménagé · carte.cleon.re</title>
 <meta name="robots" content="noindex">
-<meta name="referrer" content="no-referrer">
-<title>Une carte pour toi</title>
-<meta name="description" content="Une carte de vœux qui prend vie.">
-<link rel="icon" href="../icone.svg" type="image/svg+xml">
-  <script type="module" crossorigin src="../assets/carte-D74mFGM6.js"></script>
-  <link rel="modulepreload" crossorigin href="../assets/ico-BlVPhJ_e.js">
-  <link rel="modulepreload" crossorigin href="../assets/base-Cp8Rbn9i.js">
-  <link rel="modulepreload" crossorigin href="../assets/langue-n4R6JdtH.js">
-  <link rel="modulepreload" crossorigin href="../assets/theme-Dg-HVKTZ.js">
-  <link rel="modulepreload" crossorigin href="../assets/rolldown-runtime-BLXQ4ufn.js">
-  <link rel="modulepreload" crossorigin href="../assets/rendu-B_P6PAhE.js">
-  <link rel="modulepreload" crossorigin href="../assets/sons-B5V1uXiK.js">
-  <link rel="modulepreload" crossorigin href="../assets/vue-CmUsZ8fy.js">
-  <link rel="modulepreload" crossorigin href="../assets/mesure-ChmS6Mus.js">
-  <link rel="stylesheet" crossorigin href="../assets/carte-hl-eCOMl.css">
-</head>
-<body class="attente">
-<canvas id="camera" aria-hidden="true"></canvas>
-<div id="cadre"><canvas id="scene" role="img" aria-label="La carte en 3D" data-en-label="The card in 3D"></canvas></div>
-<canvas id="scene-ar" aria-hidden="true"></canvas>
-<header class="haut">
-  <button type="button" class="rond" id="son" hidden></button>
-  <button type="button" class="rond" id="ciel" hidden></button>
-  <span class="pousse"></span>
-  <button type="button" class="rond" id="photo" hidden aria-label="Prendre une photo souvenir" data-en-label="Take a photo"></button>
-</header>
-<main class="accueil" id="accueil">
-  <div class="mot"><h1 id="titre">…</h1><p id="sous"></p></div>
-  <form id="secret" hidden>
-    <label for="mot" data-en="Secret word">Mot secret</label>
-    <div class="champ"><input id="mot" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="go"><button class="plein" type="submit" data-en="Open">Ouvrir</button></div>
-    <p class="erreur" id="faux" role="alert" hidden data-en="That is not the right word. Try again.">Ce n’est pas le bon mot. Essaie encore.</p>
-  </form>
-  <div class="actions" id="actions" hidden>
-    <button type="button" class="plein grand" id="ar"><span class="jauge"></span><i data-ico="Scan"></i><b data-en="Bring the card to life">Donner vie à la carte</b></button>
-    <button type="button" class="simple" id="sans" data-en="See it without the camera">Voir sans la caméra</button>
-  </div>
-  <p class="vie" data-en="Visits are counted anonymously, with no cookie. <a href=&quot;../credits/&quot;>Privacy</a>">Visites comptées de façon anonyme, sans cookie. <a href="../credits/">Confidentialité</a></p>
-</main>
-<section class="viser" id="viser" hidden>
-  <div class="cible"><i></i><i></i><i></i><i></i></div>
-  <p id="viser-mot" role="status"></p>
-  <button type="button" class="simple clair" id="viser-sans" hidden data-en="See it without the camera">Voir sans la caméra</button>
-</section>
-<nav class="dock" id="dock" hidden></nav>
-<section class="lecture" id="lecture" aria-label="Lire la carte, étape par étape" data-en-label="Read the card, step by step" hidden>
-  <figure class="feuille" id="feuille" hidden></figure>
-  <nav class="onglets" id="onglets" aria-label="Les parties de la carte" data-en-label="The parts of the card"></nav>
-  <div class="lecture-texte"><b id="lecture-titre"></b><span id="lecture-note"></span></div>
-  <div class="lecture-nav">
-    <button type="button" class="simple" id="lecture-prec"></button>
-    <span class="compte" id="lecture-compte" aria-live="polite"></span>
-    <button type="button" class="plein" id="lecture-suiv"></button>
-  </div>
-</section>
-<div class="bande" id="bande" role="status" hidden><p></p><button type="button" hidden></button><button type="button" class="fermer" data-ico="X" aria-label="Fermer" data-en-label="Close"></button><i class="temps"></i></div>
-<aside class="invite" id="invite" aria-labelledby="invite-t" hidden>
-  <img src="../icone.svg" alt="" width="44" height="44">
-  <div><b id="invite-t" data-en="Your turn to make one">À toi d’en faire une</b><p data-en="Make your card for free, then share it.">Crée ta carte gratuitement, puis partage-la.</p></div>
-  <button type="button" class="rond" id="invite-non" data-ico="X" aria-label="Fermer" data-en-label="Close"></button>
-  <div class="suite"><a class="plein" id="invite-oui" data-en="Make my card">Créer ma carte</a><button type="button" class="simple" id="invite-dire" data-en="Tell someone about it">En parler à quelqu’un</button></div>
-</aside>
-<audio id="voix"></audio>
-<dialog id="image" aria-label="Photo"><img alt=""><div class="actions"><a class="plein" id="garder" download="carte.jpg" data-en="Save the photo">Garder la photo</a><button type="button" class="simple" id="fermer" data-en="Close">Fermer</button></div></dialog>
-</body>
-</html>
+<link rel="canonical" href="https://carte.cleon.re/c/">
+<script>location.replace('https://carte.cleon.re/' + location.pathname.replace(/^\/YourArGreetingCard\/?/i, '') + location.search + location.hash)</script>
+<style>body{font:18px/1.5 system-ui,sans-serif;display:grid;place-items:center;min-height:100vh;margin:0;background:#0f1218;color:#f4efe6;text-align:center}a{color:#f2c46d}</style>
+</head><body><main><p>La carte a déménagé · The card has moved</p><p><a id="l" href="https://carte.cleon.re/c/">carte.cleon.re</a></p></main>
+<script>document.getElementById('l').href='https://carte.cleon.re/' + location.pathname.replace(/^\/YourArGreetingCard\/?/i, '') + location.search + location.hash</script>
+</body></html>

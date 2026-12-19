@@ -1,82 +1,10 @@
-<!doctype html>
-<html lang="fr">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#e8edf5">
-<title>Carte de vœux en réalité augmentée, gratuite · YourArGreetingCard</title>
-<meta name="description" content="Crée une carte de Noël ou de Nouvel An, imprime-la : un monde en 3D en sort quand on la vise avec un téléphone. Gratuit, sans compte.">
-<link rel="canonical" href="https://pleondev.github.io/YourArGreetingCard/">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="YourArGreetingCard">
-<meta property="og:locale" content="fr_FR">
-<meta property="og:url" content="https://pleondev.github.io/YourArGreetingCard/">
-<meta property="og:title" content="Carte de vœux en réalité augmentée, gratuite · YourArGreetingCard">
-<meta property="og:description" content="Crée une carte de Noël ou de Nouvel An, imprime-la : un monde en 3D en sort quand on la vise avec un téléphone. Gratuit, sans compte.">
-<meta property="og:image" content="https://pleondev.github.io/YourArGreetingCard/partage.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"YourArGreetingCard","url":"https://pleondev.github.io/YourArGreetingCard/","description":"Éditeur gratuit de cartes de vœux en réalité augmentée : on imprime la carte, un monde en 3D en sort quand on la vise avec un téléphone.","applicationCategory":"DesignApplication","operatingSystem":"Web, iOS, Android","inLanguage":["fr","en"],"isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"image":"https://pleondev.github.io/YourArGreetingCard/partage.jpg"}</script>
-<link rel="icon" href="./icone.svg" type="image/svg+xml">
-  <script type="module" crossorigin src="./assets/vitrine-Bs_f6qEi.js"></script>
-  <link rel="modulepreload" crossorigin href="./assets/ico-BlVPhJ_e.js">
-  <link rel="modulepreload" crossorigin href="./assets/base-Cp8Rbn9i.js">
-  <link rel="modulepreload" crossorigin href="./assets/langue-n4R6JdtH.js">
-  <link rel="modulepreload" crossorigin href="./assets/mesure-ChmS6Mus.js">
-  <link rel="modulepreload" crossorigin href="./assets/preload-helper-CVpTRPXV.js">
-  <link rel="modulepreload" crossorigin href="./assets/theme-Dg-HVKTZ.js">
-  <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-BLXQ4ufn.js">
-  <link rel="modulepreload" crossorigin href="./assets/rendu-B_P6PAhE.js">
-  <link rel="modulepreload" crossorigin href="./assets/sons-B5V1uXiK.js">
-  <link rel="modulepreload" crossorigin href="./assets/stockage-Dt2rDt1-.js">
-  <link rel="stylesheet" crossorigin href="./assets/preload-helper-zLMsYblY.css">
-  <link rel="stylesheet" crossorigin href="./assets/vitrine-B1QH9V5k.css">
-  <link rel="stylesheet" crossorigin href="./assets/base-C5cEDfbG.css">
-</head>
-<body>
-<a class="saut" href="#suite" data-en="Skip the intro">Passer l’intro</a>
-<header class="tete" id="tete"><a href="./" class="logo" aria-label="YourArGreetingCard"><img src="./icone.svg" alt="" width="36" height="36"><b>YourArGreetingCard</b></a><span></span><button type="button" class="rond" id="theme"></button><button type="button" class="rond" id="langue"></button><a class="bouton" href="creer/" data-en="Make a card">Créer une carte</a></header>
-
-<main>
-<section class="eveil" id="eveil" aria-label="La carte qui prend vie" data-en-label="The card that comes alive"><div class="fixe">
-  <div class="scene"><img class="secours" src="./f/village-p-m.webp" alt="" width="900" height="1277"><canvas id="c-eveil" role="img" aria-label="Une carte s’ouvre et un village en sort" data-en-label="A card opens and a village rises from it"></canvas></div>
-  <div class="dit d0"><h1><span data-en="A card for">Une carte pour</span> <label><span class="cache" data-en="First name">Prénom</span><input id="prenom" maxlength="14" autocomplete="off" spellcheck="false" enterkeyhint="done"></label></h1><p class="resume" data-en="Print it, fold it, point your phone at it: a 3D world rises from the paper. Free, no account, no app.">Imprime-la, plie-la, vise-la avec ton téléphone : un monde en 3D sort du papier. Gratuit, sans compte, sans application.</p><p id="invite"><span class="souris" data-en="Type a name, then scroll.">Écris un prénom, puis fais défiler.</span><span class="tactile"><span data-en="Type a name, then swipe up">Écris un prénom, puis glisse vers le haut</span><i class="monte" aria-hidden="true"></i></span></p></div>
-  <div class="dit d1"><h2 data-en="It opens.">Elle s’ouvre.</h2></div>
-  <div class="dit d2"><h2 data-en="A village climbs out.">Un village en sort.</h2></div>
-  <div class="dit d3"><h2 data-en="Touch it.">Touche-le.</h2><p data-en="The bell, the gifts, the tree: everything answers.">La cloche, les cadeaux, le sapin : tout répond.</p><p class="astuce" id="astuce" data-en="Draw with your finger: write your name in the snow.">Dessine du doigt : écris ton prénom dans la neige.</p><div class="rang"><a class="bouton grand" data-nom href="creer/"><span data-en="Make this card">Créer cette carte</span></a><button type="button" class="rond plein" id="son"></button><button type="button" class="bouton tactile" id="neige" aria-pressed="false"><span class="hors" data-en="Write my name in the snow">Écrire mon prénom dans la neige</span><span class="dans" data-en="Done, back to scrolling">Terminé, reprendre le défilement</span></button></div></div>
-  <i class="fil" aria-hidden="true"></i>
-</div></section>
-
-<section class="mondes" id="suite"><div class="scene"><canvas id="c-mondes" role="img" aria-label="Le monde choisi, en 3D" data-en-label="The chosen world, in 3D"></canvas></div>
-  <div class="titre"><p data-en="Nine worlds to slip inside a card">Neuf mondes à glisser dans une carte</p><h2 class="palettes" id="palettes" aria-live="polite"></h2></div>
-  <div class="heure" id="heure"></div>
-  <div class="main" id="main" role="radiogroup" aria-label="Choisir un monde" data-en-label="Choose a world"></div>
-</section>
-
-<section class="colle" id="colle"><div class="texte"><h2 data-en="Stick on whatever you like.">Colle ce que tu veux.</h2><p data-en="Drag the pieces onto the card. The editor has the rest: your photos, 21 typefaces, layers, groups, shortcuts.">Fais glisser les pièces sur la carte. L’éditeur a tout le reste : tes photos, 21 polices, calques, groupes, raccourcis.</p><button type="button" class="bouton grand" id="finir" data-en="Finish it in the editor">La finir dans l’éditeur</button></div>
-  <div class="table" id="table"><div class="feuille"><canvas id="c-colle" width="700" height="990" aria-hidden="true"></canvas></div></div>
-</section>
-
-<section class="vise" id="vise"><div class="photo"><img class="papier" alt=""><div class="tel" id="tel" role="slider" tabindex="0" aria-label="Déplacer le téléphone" data-en-label="Move the phone" aria-valuemin="0" aria-valuemax="100" aria-valuenow="20"><div class="ecran"><img alt=""></div></div></div>
-  <div class="texte"><h2 data-en="Slide the phone over it.">Passe le téléphone dessus.</h2><p data-en="Scan the code on the back, point at the front. No app to install, on iPhone as on Android.">On scanne le code au dos, on vise le devant. Aucune application à installer, sur iPhone comme sur Android.</p></div>
-</section>
-
-<section class="plie" id="plie"><div class="fixe"><div class="texte"><h2 data-en="One sheet.<br>One fold.">Une feuille.<br>Un pli.</h2><ol><li data-en="Print on both sides, at 100%.">Imprime recto verso, à 100 %.</li><li data-en="Fold along the middle.">Plie au milieu.</li><li data-en="Stand it up. It is ready.">Pose-la debout. Elle est prête.</li></ol><p data-en="Also as a folded A6, a flat A5 and a postcard. Got a list of names? One PDF makes a card for each.">Aussi en A6 pliée, en carton A5 et en carte postale. Une liste de prénoms ? Un seul PDF fait une carte pour chacun.</p></div>
-  <div class="atelier" aria-hidden="true"><div class="machine"><i></i></div><div class="rail"><div class="page"><div class="pan g"><canvas></canvas><canvas class="ar"></canvas></div><div class="pan d"><canvas></canvas><canvas class="ar"></canvas></div></div></div></div></div>
-</section>
-
-<section class="secret" id="secret"><h2 data-en="The whole card<br>fits in the link.">Toute la carte<br>tient dans le lien.</h2>
-  <div class="coffre"><p class="chiffre" id="chiffre" aria-hidden="true"></p><button type="button" class="tenir" id="tenir"><i></i><span data-en="Hold to decrypt">Maintiens pour déchiffrer</span></button></div>
-  <p class="petit" data-en="It is encrypted on your device, and nothing is kept on a server, unless you put a photo or a voice in the scene. Want it for one person only? Add a secret word.">Elle est chiffrée sur ton appareil, et rien n’est gardé sur un serveur, sauf si tu mets une photo ou une voix dans la scène. Tu la réserves à une seule personne ? Ajoute un mot secret.</p>
-</section>
-
-<section class="gratuit" id="gratuit" data-cote="0"><div class="scene"><canvas id="c-piece" role="img" aria-label="Une pièce d’or tombe dans la neige : 0 € d’un côté, 0 compte de l’autre" data-en-label="A gold coin falls in the snow: €0 on one side, 0 sign-up on the other"></canvas></div>
-  <div class="texte"><h2><span data-en="Totally free.">Totalement gratuit.</span> <span data-en="No account.">Et sans compte.</span></h2><p data-en="Create, print, send, bring to life: you pay nothing. In return, a small credit stays on your card.">Créer, imprimer, envoyer, animer : tu ne paies rien. En échange, une petite mention du site reste sur ta carte.</p><button type="button" class="bouton grand" id="lancer" data-en="Flip the coin">Lancer la pièce</button></div>
-</section>
-
-<section class="fin" id="fin"><div class="scene"><canvas id="c-fin" role="img" aria-label="Feu d’artifice sur une ville en papier" data-en-label="Fireworks over a paper city"></canvas></div><div class="texte"><h2 data-en="Write a name in the sky.">Écris un nom dans le ciel.</h2><form id="ciel"><label class="cache" for="nom-ciel" data-en="First name">Prénom</label><input id="nom-ciel" maxlength="14" autocomplete="off" spellcheck="false" enterkeyhint="go"><button class="bouton grand clair" data-en="Light it up">Allumer</button></form><p><a class="bouton grand" id="faire" href="creer/" data-en="Make the card">Créer sa carte</a><span data-en="Or touch the sky: every tap launches a rocket.">Ou touche le ciel : chaque appui lance une fusée.</span></p></div>
-  <footer><span>YourArGreetingCard</span><a href="aide/" data-en="Help">Aide</a><a href="conditions/" data-en="Terms of use">Conditions d’utilisation</a><a href="credits/" data-en="Credits and privacy">Crédits et confidentialité</a></footer></section>
-</main>
-</body>
-</html>
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>La carte a déménagé · carte.cleon.re</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://carte.cleon.re/">
+<script>location.replace('https://carte.cleon.re/' + location.pathname.replace(/^\/YourArGreetingCard\/?/i, '') + location.search + location.hash)</script>
+<style>body{font:18px/1.5 system-ui,sans-serif;display:grid;place-items:center;min-height:100vh;margin:0;background:#0f1218;color:#f4efe6;text-align:center}a{color:#f2c46d}</style>
+</head><body><main><p>La carte a déménagé · The card has moved</p><p><a id="l" href="https://carte.cleon.re/">carte.cleon.re</a></p></main>
+<script>document.getElementById('l').href='https://carte.cleon.re/' + location.pathname.replace(/^\/YourArGreetingCard\/?/i, '') + location.search + location.hash</script>
+</body></html>
